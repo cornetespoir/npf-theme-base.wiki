@@ -50,7 +50,8 @@ To separate each post, we can loop through our post array. I'm choosing to name 
 for (const post of posts) {
 ```
 
-inside of this loop I started setting some variables that are optional, but will make it easier to read
+Inside of this loop I started setting some variables that are optional, but will make it easier to read
+
 ```JS
     let npf = post.npf
     let permalink = post.permalink
@@ -68,7 +69,7 @@ But let's take a closer look at how each section is being added to the post
 
 ## Reblog headers
 
-Here i'm checking for if there is a reblog trail, and if there is, we'll start mapping through all of those trails (each reblog/reply to the post), and start creating containers for the reblog header and post content
+Here I'm checking for if there is a reblog trail, and if there is, we'll start mapping through all of those trails (each reblog/reply to the post), and start creating containers for the reblog header and post content
 
 ```JS
  if (npf.trail) {
@@ -97,7 +98,7 @@ Here i'm checking for if there is a reblog trail, and if there is, we'll start m
 
 You can also see here that I have two separate functions for the header and content. 
 
-for createHeader()  we're passing in the values for the blog name, url, if it can be followed, and if there is any value for tumblrmart accessories (checkmarks)
+For createHeader(), we're passing in the values for the blog name, url, if it can be followed, and if there is any value for tumblrmart accessories (checkmarks)
 
 ```JS
 function createHeader(blogName, blogURL, active, tumblrmart_accessories) {
@@ -124,7 +125,7 @@ After the reblog header is fully built out in this function, we are returning th
 
 A summary of how the reblog header gets added to the page, skipping the extra classes and just focusing on what's actually getting things on the page
 
-1. we loop through each post in the posts array and set a variable for the npf object
+1. We loop through each post in the posts array and set a variable for the npf object
 ```JS
 for (const post of posts) {
     let npf = post.npf
@@ -155,6 +156,6 @@ if (trail.blog) {
 function createHeader(blogName, blogURL, active, tumblrmart_accessories) {
 ```
 
-and that function builds the reblog header element and returns it.
+And that function builds the reblog header element and returns it.
 
 Most if not all of the content in the posts will be handled this way, just receiving different pieces of the information from the NPF variable, but I can cover more of them in the same level of detail.
