@@ -44,7 +44,7 @@ We can break this into 3 parts
 2. We're going to take the data and give it proper containers, classes, etc, and append that to the post we created
 3. We need to append the post to the post container
 
-To separate each post, we can loop through our post array. I'm choose to name the individual post "post" for simplicity and readability, but it does not have to be called this. 
+To separate each post, we can loop through our post array. I'm choosing to name the individual post "post" for simplicity and readability, but it does not have to be called this. 
 
 ```JS
 for (const post of posts) {
