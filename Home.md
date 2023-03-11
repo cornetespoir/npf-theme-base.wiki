@@ -6,7 +6,7 @@ This is intended for anyone who might find the official one overwhelming and nee
 
 Like the official documentation states, the `{NPF}` variable gives us a JSON object representation of a post. This gives us access to a lot more information than the original theme documentation gave us, including access to new/future features. 
 
-I started off by making an array called Posts and then uses the `{block:Posts}{/Block:Posts}` block to push the new information to the array.
+I started off by making an array called Posts and then used the `{block:Posts}{/Block:Posts}` block to push the new information to the array.
 The reason I did it this way is because the post block is used to render each post on the page.
 This means for post 1, it's going to push an object that includes the id, note count,  NPF variable, etc, for that post. And it will do that for each post on the page. 
 
