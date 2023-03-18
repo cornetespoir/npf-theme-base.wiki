@@ -17,15 +17,18 @@ Here is a simple example of this with only the id, note count, permalink, and NP
 ```JS
  {block:Posts}
     posts.push({
-        id: `{PostID}`, 
+        id: `{JSPostID}`, 
         {block:NoteCount}
-        noteCount: `{NoteCountWithLabel}`, 
+        noteCount: `{JSNoteCountWithLabel}`, 
         {/block:NoteCount}
-        permalink: `{Permalink}`,
-        npf: {NPF}
+        permalink: `{JSPermalink}`,
+        npf: JSON.parse({JSNPF})
     })
  {/block:Posts}
 ```
+
+> Notice I am adding JS before these variables, like `{JSNPF}` instead of just `{NPF}`. This makes the variable into a string first, which helps in the case of, for example, closing script tags in an NPF post's text content. Closing script tags will be interpreted as an HTML closing tag and 'end' the script tag, even if it's in a string. 
+
 If we were to add `console.log(posts)` to our code and go to the blog page, it should look something like this in the dev tools
 
 ![image](https://user-images.githubusercontent.com/35387318/224510293-5ed2c3da-ccb3-44fc-8f04-c46dbdbc3440.png)
