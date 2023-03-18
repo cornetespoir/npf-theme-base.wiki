@@ -27,7 +27,7 @@ Here is a simple example of this with only the id, note count, permalink, and NP
  {/block:Posts}
 ```
 
-> Notice I am adding JS before these variables, like `{JSNPF}` instead of just `{NPF}`. This makes the variable into a string first, which helps in the case of, for example, closing script tags in an NPF post's text content. Closing script tags will be interpreted as an HTML closing tag and 'end' the script tag, even if it's in a string. 
+> Notice I am adding JS before these variables, like `{JSNPF}` instead of just `{NPF}`. This makes the variable into a string first, which is necessary for these values to be used in our script. This is also necessary in the case of, for example, closing script tags in an NPF post's text content. Closing script tags will be interpreted as an HTML closing tag and 'end' the script tag, even if it's in a string. If you do not want to use the JS prefix, you can also choose to wrap the regular variables in quotes, though it does the same thing as the JS prefix.
 
 If we were to add `console.log(posts)` to our code and go to the blog page, it should look something like this in the dev tools
 
